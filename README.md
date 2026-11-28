@@ -1,5 +1,5 @@
 # Power BI Insurance Risk & Claims Analysis Dashboard
-You Can Check Out The DASHBOARD There (Folder Number 3) And You Can Also Check Out The Power Bi File Using the Power Bi App (Folder Number 4) To see the Actual Dashboard LIVE
+You Can Check Out The DASHBOARD There (Folder Number 2) And You Can Also Check Out The Power Bi File Using the Power Bi App (Folder Number 3) To see the Actual Dashboard LIVE
 
 ## Project Overview
 This project focuses on analyzing insurance policies and claims data using Microsoft Power BI. The goal is to explore insurance risk patterns, identify claims trends, and provide meaningful insights through an interactive dashboard.
