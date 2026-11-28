@@ -54,7 +54,7 @@ This project demonstrates the use of Power BI to transform insurance data into m
 
 ---
 
-**Author:** Vukosi Ckint Chauke
+**Author:** Vukosi Clint Chauke
 
 **Project Type:** Data Analytics | Power BI
 
